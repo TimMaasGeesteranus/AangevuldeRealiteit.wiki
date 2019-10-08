@@ -1,1 +1,1 @@
-© 2019 InterestAR
+© 2019 - 2020 InterestAR
